@@ -46,6 +46,9 @@ func (l *RateLimiter) Allow() bool {
 		return false
 	}
 
+	// Example: with a 1-second interval, if 2.5 seconds have elapsed, add 2
+	// tokens and advance lastRefill by 2 seconds. The remaining 0.5 seconds
+	// counts toward the next token.
 	now := l.now()
 	elapsed := now.Sub(l.lastRefill)
 	if elapsed >= l.refillInterval {
