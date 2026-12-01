@@ -18,6 +18,12 @@ My focus areas include:
 - Database Design
 - Fault Tolerance
 
+## 📚 Star Story
+
+| Topic | Link|
+|---|---|
+| Resync| [Read](hld/star-story/Resync-story.excalidraw.svg) |
+
 ## 📚 Core Concepts
 
 | Topic | Link | Core Implementation|
